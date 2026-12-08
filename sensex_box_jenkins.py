@@ -6,9 +6,9 @@
 -------------------------------------------------------------------------------------
  HOW TO RUN
      pip install pandas numpy scipy statsmodels arch matplotlib
-     python Command_File_SENSEX_BoxJenkins.py  [raw_csv]  [output_folder]
+     python sensex_box_jenkins.py  [raw_csv]  [output_folder]
  Defaults: raw_csv = Raw_Data_BSE_SENSEX_Daily_01012015_31122017.csv
-           output_folder = Output
+           output_folder = Output (default)
  Raw data: S&P BSE SENSEX daily index values, 01/01/2015 - 31/12/2017, downloaded
            from the official BSE website (Indices > Historical Data / Index Archive,
            https://www.bseindia.com/indices/IndexArchiveData.html), CSV unchanged.
